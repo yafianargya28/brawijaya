@@ -72,7 +72,7 @@
 
                                 <td>
                                     @if ($project->image)
-                                        <img src="{{ asset('images/' . $project->image) }}"
+                                        <img src="{{ asset('image/' . $project->image) }}"
                                             alt="{{ $project->title }}"
                                             class="rounded-3 shadow-sm"
                                             style="width: 85px; height: 60px; object-fit: cover;">

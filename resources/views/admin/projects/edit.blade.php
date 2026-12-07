@@ -11,7 +11,7 @@
                     <label class="form-label">Gambar</label>
                     @if ($project->image)
                         <div class="mb-2">
-                            <img src="{{ asset('images/' . $project->image) }}" class="img-thumbnail" style="width: 300px;"
+                            <img src="{{ asset('image/' . $project->image) }}" class="img-thumbnail" style="width: 300px;"
                                 alt="">
                         </div>
                     @endif
