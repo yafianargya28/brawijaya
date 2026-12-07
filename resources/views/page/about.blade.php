@@ -1,4 +1,3 @@
-
 @extends('layouts.app')
 
 @section('title', 'Sekilas Brawijaya Hospital')
@@ -86,21 +85,14 @@
 </style>
 
 <div class="container sekilas-page">
-
-    <!-- JUDUL -->
     <h1 class="judul-sekilas">Sekilas</h1>
-
-    <!-- GAMBAR DAN DESKRIPSI -->
     <div class="row align-items-start">
-
         <div class="col-lg-6 mb-4">
             <img src="{{ asset('images/brawijayaabout.webp') }}"
                 alt="Brawijaya Hospital"
                 class="sekilas-image">
         </div>
-
         <div class="col-lg-6 sekilas-text">
-
             <p>
                 Brawijaya Hospital Group adalah penyedia layanan kesehatan
                 swasta terkemuka di Indonesia, yang menghadirkan perawatan
@@ -108,7 +100,6 @@
                 enam rumah sakit dan satu klinik: Antasari, Saharjo, Taman Mini,
                 Duren Tiga, Depok, Tangerang, dan Klinik Kemang.
             </p>
-
             <p>
                 Didirikan pada tahun 2006 sebagai pelopor rumah sakit ibu dan
                 anak, Brawijaya Hospital Group telah berkembang menjadi jaringan
@@ -118,7 +109,6 @@
                 termasuk peserta BPJS Kesehatan dan Tenaga Kerja
                 (khusus di Brawijaya Hospital Tangerang).
             </p>
-
             <p>
                 Didukung oleh lebih dari 600 dokter ahli serta 1.000 perawat dan
                 staf profesional, layanan kami diperkuat dengan teknologi medis
@@ -128,11 +118,8 @@
                 Center, dan Comprehensive Children Center—menjadi rujukan
                 nasional untuk kasus-kasus medis kompleks.
             </p>
-
         </div>
     </div>
-
-    <!-- VISI DAN MISI -->
     <div class="visi-misi">
 
         <h2>Visi</h2>
@@ -149,8 +136,6 @@
             pada pasien dengan taraf internasional dengan mengadopsi
             teknologi terkini.
         </p>
-
-        <!-- CERITA KAMI -->
         <div class="cerita-kami">
 
             <h2>Cerita Kami</h2>

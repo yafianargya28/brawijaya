@@ -1,4 +1,3 @@
-
 @extends('layouts.app')
 
 @section('title', 'Home - Brawijaya Hospital')
@@ -12,7 +11,6 @@
         padding: 15px 0 30px;
     }
 
-    /* Banner */
     .home-banner {
         width: 100%;
         margin-bottom: 35px;
@@ -26,7 +24,6 @@
         object-fit: cover;
     }
 
-    /* Deskripsi */
     .home-description {
         padding: 0 20px;
     }
